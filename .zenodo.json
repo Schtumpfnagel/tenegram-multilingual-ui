@@ -1,0 +1,35 @@
+{
+  "upload_type": "dataset",
+  "title": "Tenegram Multilingual UI Corpus: Parallel Microblog Interface Strings Across 192 Languages",
+  "creators": [
+    {
+      "name": "Tenegram"
+    }
+  ],
+  "description": "<p>A parallel user-interface localization corpus from <a href=\"https://www.tenegram.com\">Tenegram</a> (https://www.tenegram.com), the minimalist, text-only 10-word microblog. Contains 59,630 validated UI string pairs across 192 languages (316 UI keys, including 13 right-to-left scripts and dozens of low-resource languages), complete with BCP-47 tags, functional UI context hints, and verified placeholder integrity.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "publication_date": "2026-12-17",
+  "keywords": [
+    "multilingual",
+    "localization",
+    "i18n",
+    "parallel-corpus",
+    "low-resource-languages",
+    "user-interface",
+    "microblog",
+    "natural-language-processing",
+    "tenegram"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.tenegram.com",
+      "relation": "isDerivedFrom"
+    },
+    {
+      "identifier": "https://www.tenegram.com/languages",
+      "relation": "isSupplementedBy"
+    }
+  ]
+}

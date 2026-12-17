@@ -1,0 +1,193 @@
+lang_code,bcp47,language_en,language_native,rtl,default_timezone,translated_keys,total_source_keys,coverage_pct,locked_keys
+en,en,English,English,False,America/New_York,316,316,100.0,0
+sv,sv,Swedish,Svenska,False,Europe/Stockholm,309,316,97.78,0
+de,de,German,Deutsch,False,Europe/Berlin,308,316,97.47,0
+fr,fr,French,Français,False,Europe/Paris,308,316,97.47,0
+es,es,Spanish,Español,False,Europe/Madrid,309,316,97.78,0
+it,it,Italian,Italiano,False,Europe/Rome,314,316,99.37,0
+pt,pt,Portuguese,Português,False,Europe/Lisbon,309,316,97.78,0
+pt-br,pt-BR,Portuguese (Brazil),Português (Brasil),False,America/Sao_Paulo,309,316,97.78,0
+nl,nl,Dutch,Nederlands,False,Europe/Amsterdam,309,316,97.78,0
+ja,ja,Japanese,日本語,False,Asia/Tokyo,314,316,99.37,0
+af,af,Afrikaans,Afrikaans,False,Africa/Johannesburg,308,316,97.47,0
+sq,sq,Albanian,Shqip,False,Europe/Tirane,314,316,99.37,0
+am,am,Amharic,አማርኛ,False,Africa/Addis_Ababa,309,316,97.78,0
+ar,ar,Arabic,العربية,True,Asia/Riyadh,314,316,99.37,0
+hy,hy,Armenian,Հայերեն,False,Asia/Yerevan,309,316,97.78,0
+az,az,Azerbaijani,Azərbaycanca,False,Asia/Baku,316,316,100.0,0
+eu,eu,Basque,Euskara,False,Europe/Madrid,316,316,100.0,0
+be,be,Belarusian,Беларуская,False,Europe/Minsk,316,316,100.0,0
+bn,bn,Bengali,বাংলা,False,Asia/Dhaka,309,316,97.78,0
+bs,bs,Bosnian,Bosanski,False,Europe/Sarajevo,308,316,97.47,0
+bg,bg,Bulgarian,Български,False,Europe/Sofia,308,316,97.47,0
+my,my,Burmese,မြန်မာဘာသာ,False,Asia/Yangon,308,316,97.47,0
+ca,ca,Catalan,Català,False,Europe/Madrid,309,316,97.78,0
+ceb,ceb,Cebuano,Cebuano,False,Asia/Manila,309,316,97.78,0
+zh,zh,Chinese (Simplified),简体中文,False,Asia/Shanghai,309,316,97.78,0
+zh-hant,zh-Hant,Chinese (Traditional),繁體中文,False,Asia/Taipei,314,316,99.37,0
+hr,hr,Croatian,Hrvatski,False,Europe/Zagreb,314,316,99.37,0
+cs,cs,Czech,Čeština,False,Europe/Prague,314,316,99.37,0
+da,da,Danish,Dansk,False,Europe/Copenhagen,314,316,99.37,0
+eo,eo,Esperanto,Esperanto,False,UTC,314,316,99.37,0
+et,et,Estonian,Eesti,False,Europe/Tallinn,314,316,99.37,0
+tl,tl,Filipino,Filipino,False,Asia/Manila,309,316,97.78,0
+fi,fi,Finnish,Suomi,False,Europe/Helsinki,309,316,97.78,0
+fy,fy,Western Frisian,Frysk,False,Europe/Amsterdam,309,316,97.78,0
+gl,gl,Galician,Galego,False,Europe/Madrid,308,316,97.47,0
+ka,ka,Georgian,ქართული,False,Asia/Tbilisi,308,316,97.47,0
+el,el,Greek,Ελληνικά,False,Europe/Athens,308,316,97.47,0
+gu,gu,Gujarati,ગુજરાતી,False,Asia/Kolkata,309,316,97.78,0
+ht,ht,Haitian Creole,Kreyòl ayisyen,False,America/Port-au-Prince,314,316,99.37,0
+ha,ha,Hausa,Hausa,False,Africa/Lagos,314,316,99.37,0
+he,he,Hebrew,עברית,True,Asia/Jerusalem,314,316,99.37,0
+hi,hi,Hindi,हिन्दी,False,Asia/Kolkata,314,316,99.37,0
+hu,hu,Hungarian,Magyar,False,Europe/Budapest,314,316,99.37,0
+is,is,Icelandic,Íslenska,False,Atlantic/Reykjavik,314,316,99.37,0
+ig,ig,Igbo,Igbo,False,Africa/Lagos,314,316,99.37,0
+id,id,Indonesian,Bahasa Indonesia,False,Asia/Jakarta,314,316,99.37,0
+ga,ga,Irish,Gaeilge,False,Europe/Dublin,314,316,99.37,0
+jv,jv,Javanese,Basa Jawa,False,Asia/Jakarta,314,316,99.37,0
+kn,kn,Kannada,ಕನ್ನಡ,False,Asia/Kolkata,309,316,97.78,0
+kk,kk,Kazakh,Қазақша,False,Asia/Almaty,309,316,97.78,0
+km,km,Khmer,ភាសាខ្មែរ,False,Asia/Phnom_Penh,309,316,97.78,0
+rw,rw,Kinyarwanda,Kinyarwanda,False,Africa/Kigali,309,316,97.78,0
+ko,ko,Korean,한국어,False,Asia/Seoul,308,316,97.47,0
+ku,ku,Kurdish,Kurdî,False,Asia/Baghdad,314,316,99.37,0
+ky,ky,Kyrgyz,Кыргызча,False,Asia/Bishkek,308,316,97.47,0
+lo,lo,Lao,ລາວ,False,Asia/Vientiane,308,316,97.47,0
+la,la,Latin,Latina,False,Europe/Rome,308,316,97.47,0
+lv,lv,Latvian,Latviešu,False,Europe/Riga,308,316,97.47,0
+lt,lt,Lithuanian,Lietuvių,False,Europe/Vilnius,309,316,97.78,0
+lb,lb,Luxembourgish,Lëtzebuergesch,False,Europe/Luxembourg,309,316,97.78,0
+mk,mk,Macedonian,Македонски,False,Europe/Skopje,309,316,97.78,0
+mg,mg,Malagasy,Malagasy,False,Indian/Antananarivo,309,316,97.78,0
+ms,ms,Malay,Bahasa Melayu,False,Asia/Kuala_Lumpur,314,316,99.37,0
+ml,ml,Malayalam,മലയാളം,False,Asia/Kolkata,314,316,99.37,0
+mt,mt,Maltese,Malti,False,Europe/Malta,314,316,99.37,0
+mi,mi,Maori,Te Reo Māori,False,Pacific/Auckland,314,316,99.37,0
+mr,mr,Marathi,मराठी,False,Asia/Kolkata,309,316,97.78,0
+mn,mn,Mongolian,Монгол,False,Asia/Ulaanbaatar,309,316,97.78,0
+ne,ne,Nepali,नेपाली,False,Asia/Kathmandu,309,316,97.78,0
+no,no,Norwegian,Norsk,False,Europe/Oslo,316,316,100.0,0
+ny,ny,Chichewa,Chichewa,False,Africa/Blantyre,309,316,97.78,0
+or,or,Odia,ଓଡ଼ିଆ,False,Asia/Kolkata,309,316,97.78,0
+ps,ps,Pashto,پښتو,True,Asia/Kabul,309,316,97.78,0
+fa,fa,Persian,فارسی,True,Asia/Tehran,309,316,97.78,0
+pl,pl,Polish,Polski,False,Europe/Warsaw,309,316,97.78,0
+pa,pa,Punjabi,ਪੰਜਾਬੀ,False,Asia/Kolkata,309,316,97.78,0
+ro,ro,Romanian,Română,False,Europe/Bucharest,309,316,97.78,0
+ru,ru,Russian,Русский,False,Europe/Moscow,309,316,97.78,0
+sm,sm,Samoan,Gagana Samoa,False,Pacific/Apia,309,316,97.78,0
+gd,gd,Scottish Gaelic,Gàidhlig,False,Europe/London,309,316,97.78,0
+sr,sr-Latn,Serbian,Srpski,False,Europe/Belgrade,316,316,100.0,0
+sn,sn,Shona,chiShona,False,Africa/Harare,309,316,97.78,0
+sd,sd,Sindhi,سنڌي,True,Asia/Karachi,309,316,97.78,0
+si,si,Sinhala,සිංහල,False,Asia/Colombo,309,316,97.78,0
+sk,sk,Slovak,Slovenčina,False,Europe/Bratislava,309,316,97.78,0
+sl,sl,Slovenian,Slovenščina,False,Europe/Ljubljana,309,316,97.78,0
+so,so,Somali,Soomaali,False,Africa/Mogadishu,309,316,97.78,0
+su,su,Sundanese,Basa Sunda,False,Asia/Jakarta,309,316,97.78,0
+sw,sw,Swahili,Kiswahili,False,Africa/Nairobi,309,316,97.78,0
+tg,tg,Tajik,Тоҷикӣ,False,Asia/Dushanbe,309,316,97.78,0
+ta,ta,Tamil,தமிழ்,False,Asia/Kolkata,309,316,97.78,0
+tt,tt,Tatar,Татарча,False,Europe/Moscow,309,316,97.78,0
+te,te,Telugu,తెలుగు,False,Asia/Kolkata,309,316,97.78,0
+th,th,Thai,ไทย,False,Asia/Bangkok,309,316,97.78,0
+tr,tr,Turkish,Türkçe,False,Europe/Istanbul,309,316,97.78,0
+tk,tk,Turkmen,Türkmençe,False,Asia/Ashgabat,316,316,100.0,0
+uk,uk,Ukrainian,Українська,False,Europe/Kyiv,309,316,97.78,0
+ur,ur,Urdu,اردو,True,Asia/Karachi,314,316,99.37,0
+uz,uz,Uzbek,Oʻzbekcha,False,Asia/Tashkent,316,316,100.0,0
+vi,vi,Vietnamese,Tiếng Việt,False,Asia/Ho_Chi_Minh,309,316,97.78,0
+cy,cy,Welsh,Cymraeg,False,Europe/London,309,316,97.78,0
+xh,xh,Xhosa,isiXhosa,False,Africa/Johannesburg,309,316,97.78,0
+yi,yi,Yiddish,ייִדיש,True,America/New_York,309,316,97.78,0
+yo,yo,Yoruba,Yorùbá,False,Africa/Lagos,309,316,97.78,0
+zu,zu,Zulu,isiZulu,False,Africa/Johannesburg,309,316,97.78,0
+ace,ace,Acehnese,Acèh,False,Asia/Jakarta,316,316,100.0,0
+ak,ak,Akan,Akan,False,Africa/Accra,316,316,100.0,0
+as,as,Assamese,অসমীয়া,False,Asia/Kolkata,316,316,100.0,0
+ay,ay,Aymara,Aymar aru,False,America/La_Paz,309,316,97.78,0
+ban,ban,Balinese,Basa Bali,False,Asia/Makassar,316,316,100.0,0
+bal,bal,Balochi,بلوچی,True,Asia/Karachi,316,316,100.0,0
+bm,bm,Bambara,Bamanankan,False,Africa/Bamako,316,316,100.0,0
+ba,ba,Bashkir,Башҡортса,False,Asia/Yekaterinburg,316,316,100.0,0
+bem,bem,Bemba,Ichibemba,False,Africa/Lusaka,316,316,100.0,0
+bho,bho,Bhojpuri,भोजपुरी,False,Asia/Kolkata,316,316,100.0,0
+bi,bi,Bislama,Bislama,False,Pacific/Efate,308,316,97.47,0
+bug,bug,Buginese,Basa Ugi,False,Asia/Makassar,308,316,97.47,0
+yue,yue,Cantonese,粵語,False,Asia/Hong_Kong,308,316,97.47,0
+ckb,ckb,Central Kurdish,کوردیی ناوەندی,True,Asia/Baghdad,309,316,97.78,0
+ce,ce,Chechen,Нохчийн,False,Europe/Moscow,309,316,97.78,0
+cv,cv,Chuvash,Чӑвашла,False,Europe/Moscow,314,316,99.37,0
+dv,dv,Dhivehi,ދިވެހި,True,Indian/Maldives,314,316,99.37,0
+doi,doi,Dogri,डोगरी,False,Asia/Kolkata,314,316,99.37,0
+dz,dz,Dzongkha,རྫོང་ཁ,False,Asia/Thimphu,309,316,97.78,0
+ee,ee,Ewe,Eʋegbe,False,Africa/Accra,309,316,97.78,0
+fo,fo,Faroese,Føroyskt,False,Atlantic/Faroe,309,316,97.78,0
+fj,fj,Fijian,Vosa Vakaviti,False,Pacific/Fiji,309,316,97.78,0
+ff,ff,Fula,Fulfulde,False,Africa/Dakar,309,316,97.78,0
+kl,kl,Greenlandic,Kalaallisut,False,America/Nuuk,308,316,97.47,0
+gn,gn,Guarani,Avañe'ẽ,False,America/Asuncion,308,316,97.47,0
+hak,hak,Hakka,客家語,False,Asia/Taipei,309,316,97.78,0
+hil,hil,Hiligaynon,Hiligaynon,False,Asia/Manila,314,316,99.37,0
+hmn,hmn,Hmong,Hmoob,False,Asia/Vientiane,314,316,99.37,0
+ilo,ilo,Iloko,Ilokano,False,Asia/Manila,314,316,99.37,0
+kab,kab,Kabyle,Taqbaylit,False,Africa/Algiers,309,316,97.78,0
+ks,ks,Kashmiri,کٲشُر,True,Asia/Kolkata,309,316,97.78,0
+ki,ki,Kikuyu,Gĩkũyũ,False,Africa/Nairobi,309,316,97.78,0
+rn,rn,Kirundi,Ikirundi,False,Africa/Bujumbura,309,316,97.78,0
+kg,kg,Kongo,Kikongo,False,Africa/Kinshasa,314,316,99.37,0
+kok,kok,Konkani,कोंकणी,False,Asia/Kolkata,309,316,97.78,0
+ln,ln,Lingala,Lingála,False,Africa/Kinshasa,309,316,97.78,0
+lmo,lmo,Lombard,Lombard,False,Europe/Rome,309,316,97.78,0
+nds,nds,Low German,Plattdüütsch,False,Europe/Berlin,309,316,97.78,0
+lua,lua,Luba-Kasai,Tshiluba,False,Africa/Lubumbashi,309,316,97.78,0
+lg,lg,Luganda,Luganda,False,Africa/Kampala,309,316,97.78,0
+luo,luo,Luo,Dholuo,False,Africa/Nairobi,309,316,97.78,0
+mai,mai,Maithili,मैथिली,False,Asia/Kolkata,309,316,97.78,0
+mni,mni,Manipuri,মৈতৈলোন্,False,Asia/Kolkata,309,316,97.78,0
+nan,nan,Min Nan,閩南語,False,Asia/Taipei,309,316,97.78,0
+min,min,Minangkabau,Baso Minangkabau,False,Asia/Jakarta,309,316,97.78,0
+nah,nah,Nahuatl,Nāhuatl,False,America/Mexico_City,309,316,97.78,0
+nap,nap,Neapolitan,Napulitano,False,Europe/Rome,309,316,97.78,0
+nso,nso,Northern Sotho,Sesotho sa Leboa,False,Africa/Johannesburg,309,316,97.78,0
+om,om,Oromo,Afaan Oromoo,False,Africa/Addis_Ababa,309,316,97.78,0
+pap,pap,Papiamento,Papiamentu,False,America/Curacao,309,316,97.78,0
+qu,qu,Quechua,Runasimi,False,America/Lima,309,316,97.78,0
+rom,rom,Romani,Romani čhib,False,Europe/Bucharest,309,316,97.78,0
+rm,rm,Romansh,Rumantsch,False,Europe/Zurich,309,316,97.78,0
+sg,sg,Sango,Sängö,False,Africa/Bangui,309,316,97.78,0
+sat,sat,Santali,ᱥᱟᱱᱛᱟᱲᱤ,False,Asia/Kolkata,309,316,97.78,0
+crs,crs,Seychellois Creole,Seselwa,False,Indian/Mahe,309,316,97.78,0
+shn,shn,Shan,လိၵ်ႈတႆး,False,Asia/Yangon,309,316,97.78,0
+scn,scn,Sicilian,Sicilianu,False,Europe/Rome,309,316,97.78,0
+st,st,Southern Sotho,Sesotho,False,Africa/Maseru,309,316,97.78,0
+ss,ss,Swati,SiSwati,False,Africa/Mbabane,309,316,97.78,0
+tet,tet,Tetum,Tetun,False,Asia/Dili,309,316,97.78,0
+bo,bo,Tibetan,བོད་ཡིག,False,Asia/Shanghai,309,316,97.78,0
+ti,ti,Tigrinya,ትግርኛ,False,Africa/Asmara,309,316,97.78,0
+tpi,tpi,Tok Pisin,Tok Pisin,False,Pacific/Port_Moresby,309,316,97.78,0
+to,to,Tongan,Lea fakatonga,False,Pacific/Tongatapu,309,316,97.78,0
+ts,ts,Tsonga,Xitsonga,False,Africa/Johannesburg,309,316,97.78,0
+tn,tn,Tswana,Setswana,False,Africa/Gaborone,316,316,100.0,0
+ug,ug,Uyghur,ئۇيغۇرچە,True,Asia/Urumqi,316,316,100.0,0
+vec,vec,Venetian,Vèneto,False,Europe/Rome,309,316,97.78,0
+war,war,Waray,Winaray,False,Asia/Manila,309,316,97.78,0
+wo,wo,Wolof,Wolof,False,Africa/Dakar,309,316,97.78,0
+wuu,wuu,Wu Chinese,吳語,False,Asia/Shanghai,309,316,97.78,0
+ast,ast,Asturian,Asturianu,False,Europe/Madrid,309,316,97.78,0
+br,br,Breton,Brezhoneg,False,Europe/Paris,308,316,97.47,0
+co,co,Corsican,Corsu,False,Europe/Paris,314,316,99.37,0
+haw,haw,Hawaiian,ʻŌlelo Hawaiʻi,False,Pacific/Honolulu,314,316,99.37,0
+kea,kea,Cape Verdean Creole,Kabuverdianu,False,Atlantic/Cape_Verde,309,316,97.78,0
+mfe,mfe,Mauritian Creole,Kreol morisien,False,Indian/Mauritius,309,316,97.78,0
+nr,nr,Southern Ndebele,isiNdebele,False,Africa/Johannesburg,309,316,97.78,0
+oc,oc,Occitan,Occitan,False,Europe/Paris,309,316,97.78,0
+pcm,pcm,Nigerian Pidgin,Naijá,False,Africa/Lagos,309,316,97.78,0
+sc,sc,Sardinian,Sardu,False,Europe/Rome,309,316,97.78,0
+sco,sco,Scots,Scots,False,Europe/London,309,316,97.78,0
+se,se,Northern Sami,Davvisámegiella,False,Europe/Stockholm,309,316,97.78,0
+skr,skr,Saraiki,سرائیکی,True,Asia/Karachi,316,316,100.0,0
+ve,ve,Venda,Tshivenḓa,False,Africa/Johannesburg,316,316,100.0,0
+zgh,zgh,Standard Moroccan Tamazight,ⵜⴰⵎⴰⵣⵉⵖⵜ,False,Africa/Casablanca,309,316,97.78,0
