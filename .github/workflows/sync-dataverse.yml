@@ -1,0 +1,147 @@
+name: Sync Dataset to Harvard Dataverse
+
+on:
+  push:
+    branches:
+      - main
+  release:
+    types:
+      - published
+  workflow_dispatch:
+
+jobs:
+  sync-dataverse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload dataset files to Harvard Dataverse
+        env:
+          DATAVERSE_TOKEN: ${{ secrets.DATAVERSE_TOKEN }}
+          DATAVERSE_DOI: doi:10.7910/DVN/CXQC77
+        run: |
+          pip install --quiet requests
+          python3 - << 'PYEOF'
+          import glob
+          import hashlib
+          import json
+          import os
+          import sys
+          import time
+          import requests
+
+          BASE_URL = "https://dataverse.harvard.edu"
+          DOI = os.environ["DATAVERSE_DOI"]
+          TOKEN = os.environ["DATAVERSE_TOKEN"].strip()
+          EVENT = os.environ.get("GITHUB_EVENT_NAME", "")
+          HEADERS = {"X-Dataverse-key": TOKEN}
+
+          def md5_file(path):
+              h = hashlib.md5()
+              with open(path, "rb") as f:
+                  for chunk in iter(lambda: f.read(65536), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+          def get_existing_files():
+              r = requests.get(
+                  f"{BASE_URL}/api/datasets/:persistentId/versions/:latest/files",
+                  params={"persistentId": DOI},
+                  headers=HEADERS,
+                  timeout=60,
+              )
+              if r.status_code != 200:
+                  print(f"Could not list files ({r.status_code}): {r.text}")
+                  sys.exit(1)
+              existing = {}
+              for item in r.json().get("data", []):
+                  df = item.get("dataFile", {})
+                  dir_label = (item.get("directoryLabel") or "").strip("/")
+                  label = item.get("label") or df.get("filename") or ""
+                  if label and df.get("id"):
+                      existing[(dir_label, label)] = {
+                          "id": df["id"],
+                          "md5": (df.get("md5") or "").lower(),
+                      }
+              return existing
+
+          def post_with_lock_retry(url, params, file_path, filename, meta):
+              for attempt in range(1, 7):
+                  with open(file_path, "rb") as fh:
+                      r = requests.post(
+                          url,
+                          params=params,
+                          headers=HEADERS,
+                          files={"file": (filename, fh)},
+                          data={"jsonData": json.dumps(meta)},
+                          timeout=180,
+                      )
+                  if r.status_code in (200, 201):
+                      return r
+                  msg = r.text.lower()
+                  if r.status_code in (400, 409, 423, 502, 503) and ("lock" in msg or r.status_code >= 500):
+                      wait = attempt * 4
+                      print(f"Dataset locked/busy, retrying {file_path} in {wait}s...")
+                      time.sleep(wait)
+                      continue
+                  print(f"Upload failed for {file_path} ({r.status_code}): {r.text}")
+                  sys.exit(1)
+              print(f"Timed out waiting for dataset lock on {file_path}")
+              sys.exit(1)
+
+          files_to_sync = []
+          for root_file in ["README.md", "LICENSE", "CITATION.cff"]:
+              if os.path.isfile(root_file):
+                  files_to_sync.append(("", root_file, root_file))
+          for data_file in sorted(glob.glob("data/*")):
+              if os.path.isfile(data_file) and not os.path.basename(data_file).startswith("."):
+                  files_to_sync.append(("data", os.path.basename(data_file), data_file))
+
+          existing = get_existing_files()
+          changed = 0
+
+          for dir_label, filename, local_path in files_to_sync:
+              local_md5 = md5_file(local_path)
+              current = existing.get((dir_label, filename))
+              if current and current["md5"] == local_md5:
+                  print(f"Unchanged: {local_path}")
+                  continue
+
+              if current:
+                  print(f"Replacing: {local_path} (id={current['id']})")
+                  meta = {"forceReplace": True, "tabIngest": False, "label": filename}
+                  if dir_label:
+                      meta["directoryLabel"] = dir_label
+                  post_with_lock_retry(
+                      f"{BASE_URL}/api/files/{current['id']}/replace",
+                      None,
+                      local_path,
+                      filename,
+                      meta,
+                  )
+              else:
+                  print(f"Adding: {local_path}")
+                  meta = {"tabIngest": False}
+                  if dir_label:
+                      meta["directoryLabel"] = dir_label
+                  post_with_lock_retry(
+                      f"{BASE_URL}/api/datasets/:persistentId/add",
+                      {"persistentId": DOI},
+                      local_path,
+                      filename,
+                      meta,
+                  )
+              changed += 1
+              time.sleep(2)
+
+          print(f"Sync complete. Files uploaded/replaced: {changed}")
+
+          if EVENT == "release" and changed > 0:
+              print("Publishing new Dataverse minor version...")
+              pr = requests.post(
+                  f"{BASE_URL}/api/datasets/:persistentId/actions/:publish",
+                  params={"persistentId": DOI, "type": "minor"},
+                  headers=HEADERS,
+                  timeout=60,
+              )
+              print(f"Publish response ({pr.status_code}): {pr.text}")
+          PYEOF
