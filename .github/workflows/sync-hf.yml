@@ -1,0 +1,22 @@
+name: Sync Dataset to Hugging Face
+
+on:
+  push:
+    branches:
+      - main
+  release:
+    types:
+      - published
+  workflow_dispatch:
+
+jobs:
+  sync-hf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Upload dataset to Hugging Face
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          pip install --quiet huggingface_hub
+          python3 -c 'import os; from huggingface_hub import HfApi; HfApi(token=os.environ["HF_TOKEN"]).upload_folder(folder_path=".", repo_id="Schtumpfnagel/tenegram-multilingual-ui", repo_type="dataset", allow_patterns=["README.md", "LICENSE", "CITATION.cff", "data/*"], commit_message="Sync dataset from GitHub")'
